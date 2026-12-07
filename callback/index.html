@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Rewind Files — connecting…</title>
+<style>body{background:#0b0618;color:#eee;font:18px -apple-system,sans-serif;text-align:center;padding:60px}a{color:#28f1ff}</style></head>
+<body><h2>Rewind Files</h2><p>Connecting to the local publisher…</p>
+<p id="f" style="display:none">If nothing happens, make sure the publisher is running, then <a id="l" href="#">click here</a>.</p>
+<script>
+  // OAuth relay: TikTok requires an https redirect; forward code+state to the local publisher app.
+  var u = 'http://localhost:8765/callback/' + location.search;
+  document.getElementById('l').href = u;
+  setTimeout(function(){ document.getElementById('f').style.display = 'block'; }, 2500);
+  location.replace(u);
+</script></body></html>
